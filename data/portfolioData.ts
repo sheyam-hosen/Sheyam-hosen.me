@@ -44,10 +44,12 @@ export interface HighlightItem {
 }
 
 export const personalData = {
-  name: "MOHAMMAD SHEYAM HOSEN",
-  role: "Full Stack Developer",
+  name: "Sheyam Hosen",
+  fullName: "MOHAMMAD SHEYAM HOSEN",
+  role: "Junior Frontend Developer",
+  fullRole: "Junior Frontend Developer | Aspiring Full-Stack Developer",
   specialization: "React.js, Next.js & TypeScript",
-  tagline: "Turning Ideas Into Modern Web Experiences",
+  tagline: "Crafting High-Performance & Visually Stunning Web Experiences",
   location: "Bangladesh",
   email: "mohammadsheyamhosen@gmail.com",
   secondaryEmail: "md.siam8990100@gmail.com",
@@ -59,25 +61,26 @@ export const personalData = {
   githubUsername: "sheyam-hosen",
   linkedinUrl: "https://www.linkedin.com/in/sheyam-hosen/",
   linkedinUsername: "sheyam-hosen",
-  existingPortfolioUrl: "https://sheyam-hosen.netlify.app/",
+  portfolioUrl: "https://portfolio-website-ashy-seven-20.vercel.app/",
+  existingPortfolioUrl: "https://portfolio-website-ashy-seven-20.vercel.app/",
   profileImage: "/images/profile.jpg",
   resumePdf: "/resume.pdf",
-  status: "Open for Full Stack & Frontend Engineering Roles",
+  status: "Available for Frontend & Full-Stack Roles",
   bioIntro:
-    "I am a passionate Full Stack Developer focused on building modern, responsive, and user-friendly web applications using modern web technologies. I enjoy creating beautiful interfaces, solving problems, and developing meaningful digital experiences.",
+    "I am a passionate Junior Frontend Developer from Bangladesh, continuously learning modern web technologies and building production-ready web applications with React, Next.js, and TypeScript.",
   shortBio:
-    "Dedicated developer from Bangladesh passionate about crafting fast, accessible, and visually stunning web interfaces with React, Next.js, TypeScript, and Tailwind CSS. Constantly learning and building real-world projects with clean component architecture.",
+    "Dedicated junior developer from Bangladesh passionate about crafting fast, accessible, and visually stunning web interfaces with React, Next.js, TypeScript, and Tailwind CSS. Constantly learning and building real-world projects with clean component architecture.",
   aboutText:
-    "I'm MOHAMMAD SHEYAM HOSEN, a passionate Full Stack Developer from Bangladesh. I enjoy building modern, responsive, and user-friendly web applications. I am continuously learning new technologies and improving my development skills to create better digital experiences.",
+    "I'm Sheyam Hosen, an aspiring Full-Stack Developer and passionate Junior Frontend Developer from Bangladesh. I love transforming creative ideas into intuitive, responsive, and high-performance digital experiences.",
   aboutSubtext:
-    "With a strong foundation in modern frontend architecture and hands-on experience in full-stack concepts, I design and develop high-performance web applications that balance striking UI/UX design with clean, scalable code.",
+    "With a strong foundation in modern web standards and hands-on project experience, I design and develop web applications that balance aesthetic UI/UX design with clean, scalable, and maintainable code.",
 };
 
 export const aboutHighlights: HighlightItem[] = [
   {
     title: "Clean & Maintainable Code",
     description:
-      "Writing modular, self-documenting, and scalable code following industry best practices and strict TypeScript typing.",
+      "Writing modular, self-documenting, and scalable code following modern component standards and strict TypeScript typing.",
     icon: "Code2",
   },
   {
@@ -89,7 +92,7 @@ export const aboutHighlights: HighlightItem[] = [
   {
     title: "Fast Learner & Adaptable",
     description:
-      "Rapidly adopting modern web technologies, libraries, and frameworks to deliver innovative digital solutions.",
+      "Rapidly adopting modern web technologies, libraries, and frameworks to build innovative and efficient digital solutions.",
     icon: "Zap",
   },
   {
@@ -133,7 +136,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: "TypeScript",
         category: "Frameworks & Styling",
-        level: "Advanced",
+        level: "Type-Safe",
         highlight: "Interfaces, types, generics, prop typing, robust code safety",
       },
       {
@@ -274,7 +277,7 @@ export const featuredProjects: ProjectItem[] = [
       "A modern book discovery application where users can explore books, view details, manage reading lists, and maintain a wishlist with dynamic rating analytics and responsive layout.",
     longDescription:
       "Features interactive book categorization, dynamic reading list tracking, visual rating analytics powered by Recharts, responsive layout, and toast notification alerts. Demonstrates modern App Router patterns and TypeScript interfaces.",
-    image: "/images/book_vibe.png",
+    image: "/images/bookvibe_collage.png",
     tags: ["Next.js", "React 19", "TypeScript", "Tailwind CSS"],
     features: [
       "Dynamic book catalog with categorized filtering and search",
@@ -338,7 +341,7 @@ export const featuredProjects: ProjectItem[] = [
       "FitLog is a modern and responsive fitness tracking web application built with Next.js to explore workout libraries, view exercise details, save favorite routines, and manage daily fitness plans.",
     longDescription:
       "Engineered with Next.js 16, TypeScript, Tailwind CSS, DaisyUI, and REST API integration to deliver seamless fitness logging, workout duration tracking, and dynamic calorie burn estimations.",
-    image: "/images/fitlog_tracker.svg",
+    image: "/images/fitlog_screens.png",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "DaisyUI", "REST API"],
     features: [
       "Workout Library to explore exercises with intensity metrics",
@@ -372,12 +375,12 @@ export const educationHistory: EducationItem[] = [
   },
   {
     institution: "Academic Education in Bangladesh",
-    degree: "Higher Secondary & Computing Education (SSC Ongoing)",
+    degree: "Secondary School Education (SSC Candidate / Ongoing)",
     year: "Ongoing",
-    result: "Verified Personal Background",
+    result: "Verified Academic Background",
     location: "Bangladesh",
     description:
-      "Solid mathematical and computing fundamentals fostering logical reasoning, problem-solving skills, and systematic computational thinking.",
+      "Solid mathematical and science fundamentals fostering logical reasoning, problem-solving skills, and systematic computational thinking.",
     verifiedBadges: [
       "Analytical Thinking",
       "Problem Solving",

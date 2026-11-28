@@ -1,0 +1,215 @@
+@import "tailwindcss";
+
+:root {
+  --background: #030712;
+  --foreground: #f8fafc;
+  --card-bg: rgba(8, 15, 33, 0.8);
+  --card-border: rgba(59, 130, 246, 0.2);
+  --accent-blue: #3b82f6;
+  --accent-cyan: #06b6d4;
+  --accent-indigo: #6366f1;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Custom Deep Space Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #030712;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+  border: 2px solid #030712;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
+
+/* Glassmorphism Classes */
+.glass-pill {
+  background: rgba(8, 16, 36, 0.78);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(59, 130, 246, 0.22);
+}
+
+.glass-card {
+  background: rgba(7, 13, 29, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(59, 130, 246, 0.16);
+}
+
+.glass-card-hover {
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-hover:hover {
+  background: rgba(11, 22, 48, 0.88);
+  border-color: rgba(56, 189, 248, 0.45);
+  box-shadow: 0 14px 40px -10px rgba(56, 189, 248, 0.25), 0 0 20px rgba(59, 130, 246, 0.15);
+}
+
+/* Background Cosmic Grid Pattern */
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(59, 130, 246, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+}
+
+/* Glowing Blue & Space Text Gradients */
+.text-gradient-blue {
+  background: linear-gradient(135deg, #60a5fa 0%, #38bdf8 50%, #818cf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-cyan {
+  background: linear-gradient(135deg, #38bdf8 0%, #22d3ee 50%, #818cf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-white {
+  background: linear-gradient(135deg, #ffffff 30%, #cbd5e1 70%, #93c5fd 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Star Twinkle Animation */
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+.animate-twinkle {
+  animation: twinkle 3s ease-in-out infinite;
+}
+
+/* Cosmic Pulse Glow */
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.65;
+    transform: scale(1.08);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 6s ease-in-out infinite;
+}
+
+/* Realistic Hanging Developer ID Card Swinging Pendulum */
+@keyframes lanyardPendulumSwing {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-4.2deg);
+  }
+  50% {
+    transform: rotate(0deg);
+  }
+  75% {
+    transform: rotate(4.2deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-lanyard-swing {
+  transform-origin: top center !important;
+  animation: lanyardPendulumSwing 4.8s cubic-bezier(0.445, 0.05, 0.55, 0.95) infinite !important;
+  will-change: transform;
+}
+
+/* Subtle secondary card phase oscillation */
+@keyframes cardMicroSway {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(0.8deg);
+  }
+  50% {
+    transform: rotate(0deg);
+  }
+  75% {
+    transform: rotate(-0.8deg);
+  }
+}
+
+.animate-card-micro-sway {
+  transform-origin: top center !important;
+  animation: cardMicroSway 4.8s ease-in-out infinite !important;
+  will-change: transform;
+}
+
+/* Audio wave equalizer bars */
+@keyframes audioBar {
+  0%, 100% {
+    height: 6px;
+  }
+  50% {
+    height: 22px;
+  }
+}
+
+.animate-bar-1 { animation: audioBar 0.9s ease-in-out infinite 0.1s; }
+.animate-bar-2 { animation: audioBar 0.8s ease-in-out infinite 0.3s; }
+.animate-bar-3 { animation: audioBar 1.1s ease-in-out infinite 0.15s; }
+.animate-bar-4 { animation: audioBar 0.7s ease-in-out infinite 0.4s; }
+.animate-bar-5 { animation: audioBar 1.0s ease-in-out infinite 0.25s; }
+
+/* Shimmer Button */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, rgba(59, 130, 246, 0.9) 0%, rgba(56, 189, 248, 1) 50%, rgba(99, 102, 241, 0.9) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 3.5s infinite linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

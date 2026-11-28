@@ -10,7 +10,6 @@ import {
   Download,
   ExternalLink,
   ChevronDown,
-  Sparkles,
 } from "lucide-react";
 import { personalData } from "@/data/portfolioData";
 
@@ -54,44 +53,46 @@ export default function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? "bg-[#060609]/85 backdrop-blur-md border-b border-purple-500/15 py-3 shadow-[0_4px_25px_rgba(0,0,0,0.5)]"
-          : "bg-transparent py-5"
+          ? "bg-[#060609]/90 backdrop-blur-md border-b border-purple-500/15 py-3 shadow-[0_4px_25px_rgba(0,0,0,0.5)]"
+          : "bg-transparent py-4 sm:py-5"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-        {/* Brand Logo */}
-        <Link
-          href="#home"
-          className="group flex items-center gap-3 cursor-pointer"
-          onClick={() => {
-            setActiveSection("home");
-            setMobileMenuOpen(false);
-          }}
-        >
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-purple-600 via-violet-600 to-indigo-600 p-[1.5px] transition-transform duration-300 group-hover:scale-105 shadow-[0_0_15px_rgba(168,85,247,0.35)]">
-            <div className="w-full h-full bg-[#09090f] rounded-[10px] flex items-center justify-center font-bold text-sm tracking-wider text-purple-300 group-hover:text-white transition-colors">
-              MSH
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4 w-full">
+        {/* Brand Logo: Fully transparent background, no blur, no white background or border */}
+        <div className="flex items-center shrink-0">
+          <Link
+            href="#home"
+            className="group flex items-center gap-2.5 sm:gap-3 cursor-pointer bg-transparent border-0 p-0 shadow-none select-none"
+            onClick={() => {
+              setActiveSection("home");
+              setMobileMenuOpen(false);
+            }}
+          >
+            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-purple-600 via-violet-600 to-indigo-600 p-[1.5px] transition-transform duration-300 group-hover:scale-105 shadow-[0_0_15px_rgba(168,85,247,0.35)] shrink-0">
+              <div className="w-full h-full bg-[#09090f] rounded-[10px] flex items-center justify-center font-bold text-xs sm:text-sm tracking-wider text-purple-300 group-hover:text-white transition-colors">
+                MSH
+              </div>
             </div>
-          </div>
-          <div className="flex flex-col">
-            <span className="font-bold tracking-tight text-sm sm:text-base text-zinc-100 group-hover:text-purple-400 transition-colors">
-              {personalData.name}
-            </span>
-            <span className="text-[11px] font-medium tracking-wide text-zinc-400 group-hover:text-zinc-300">
-              {personalData.role}
-            </span>
-          </div>
-        </Link>
+            <div className="flex flex-col text-left">
+              <span className="font-bold tracking-tight text-sm sm:text-base text-zinc-100 group-hover:text-purple-400 transition-colors whitespace-nowrap">
+                {personalData.name}
+              </span>
+              <span className="hidden sm:block text-[11px] font-medium tracking-wide text-zinc-400 group-hover:text-zinc-300 whitespace-nowrap">
+                {personalData.role}
+              </span>
+            </div>
+          </Link>
+        </div>
 
-        {/* Desktop Navigation Links */}
-        <nav className="hidden md:flex items-center gap-1 lg:gap-2 px-3 py-1.5 rounded-full bg-zinc-900/60 border border-purple-500/10 backdrop-blur-md">
+        {/* Desktop Navigation Links: Centered flex layout */}
+        <nav className="hidden md:flex items-center justify-center gap-1 lg:gap-1.5 px-3 py-1.5 rounded-full bg-zinc-900/60 border border-purple-500/15 backdrop-blur-md shrink-0">
           {navItems.map((item) => {
             const isActive = activeSection === item.href.substring(1);
             return (
               <a
                 key={item.name}
                 href={item.href}
-                className={`relative px-3.5 py-1.5 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 ${
+                className={`relative px-3.5 py-1.5 rounded-full text-xs lg:text-sm font-medium transition-all duration-200 whitespace-nowrap ${
                   isActive
                     ? "text-white"
                     : "text-zinc-400 hover:text-zinc-200 hover:bg-zinc-800/40"
@@ -110,13 +111,14 @@ export default function Navbar() {
           })}
         </nav>
 
-        {/* Desktop Resume Dropdown / Action */}
-        <div className="hidden md:flex items-center gap-3 relative">
-          <div className="relative">
+        {/* Right Side: Desktop Resume CTA & Mobile Hamburger Menu */}
+        <div className="flex items-center gap-3 shrink-0">
+          {/* Desktop Resume Dropdown */}
+          <div className="hidden md:block relative">
             <button
               onClick={() => setResumeDropdown(!resumeDropdown)}
               onBlur={() => setTimeout(() => setResumeDropdown(false), 200)}
-              className="flex items-center gap-2 px-4 py-2 rounded-xl text-xs lg:text-sm font-medium text-white bg-gradient-to-r from-purple-600 to-violet-600 hover:from-purple-500 hover:to-violet-500 transition-all duration-200 shadow-[0_0_20px_rgba(168,85,247,0.3)] hover:shadow-[0_0_25px_rgba(168,85,247,0.5)] active:scale-95"
+              className="flex items-center gap-2 px-4 py-2 rounded-xl text-xs lg:text-sm font-medium text-white bg-gradient-to-r from-purple-600 to-violet-600 hover:from-purple-500 hover:to-violet-500 transition-all duration-200 shadow-[0_0_20px_rgba(168,85,247,0.3)] hover:shadow-[0_0_25px_rgba(168,85,247,0.5)] active:scale-95 whitespace-nowrap"
             >
               <FileText className="w-4 h-4" />
               <span>Resume</span>
@@ -164,17 +166,17 @@ export default function Navbar() {
               )}
             </AnimatePresence>
           </div>
-        </div>
 
-        {/* Mobile Hamburger Button */}
-        <div className="flex items-center gap-2 md:hidden">
-          <button
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2 rounded-xl bg-zinc-900/80 border border-purple-500/20 text-zinc-300 hover:text-white focus:outline-none"
-            aria-label="Toggle navigation menu"
-          >
-            {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
+          {/* Mobile Hamburger Button */}
+          <div className="flex items-center md:hidden">
+            <button
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              className="p-2 rounded-xl bg-zinc-900/80 border border-purple-500/20 text-zinc-300 hover:text-white focus:outline-none transition-colors"
+              aria-label="Toggle navigation menu"
+            >
+              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
         </div>
       </div>
 
@@ -236,4 +238,3 @@ export default function Navbar() {
     </header>
   );
 }
-
