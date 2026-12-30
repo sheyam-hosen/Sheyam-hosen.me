@@ -353,6 +353,35 @@ export const featuredProjects: ProjectItem[] = [
     liveUrl: "https://assignment-6-fite-logo-mdsiam8990100-4383.vercel.app",
     featured: true,
   },
+  {
+    id: "bazaer-price",
+    title: "Bazaer Price — Daily Market Price Tracker",
+    repoName: "sheyam-hosen/Food-Bazer",
+    category: "Next.js & TypeScript",
+    badge: "Full-Stack App",
+    description:
+      "A full-stack Bangla market price tracker for monitoring daily prices of essential commodities across 8 categories, with market-by-market breakdowns and authenticated access.",
+    longDescription:
+      "Built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, and HeroUI, featuring Better Auth with MongoDB and Google OAuth, live commodity API integration, category sorting, and a scrolling price ticker.",
+    image: "/images/bazaer_price.png",
+    tags: [
+      "Next.js",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS",
+      "MongoDB",
+      "Better Auth",
+    ],
+    features: [
+      "Daily price tracking & % changes across 8 categories",
+      "Market-wise min, max & average price breakdown tables",
+      "Auth with email/password & Google OAuth (Better Auth)",
+      "Scrolling price ticker & price sorting on category pages",
+    ],
+    githubUrl: "https://github.com/sheyam-hosen/Food-Bazer",
+    liveUrl: "https://food-bazer.vercel.app",
+    featured: true,
+  },
 ];
 
 export const educationHistory: EducationItem[] = [
